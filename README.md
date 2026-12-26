@@ -9,10 +9,14 @@ Built with Python, Flask, SQLite, HTML, CSS and JavaScript.
 - Anonymous history (passwords are never stored)
 
 ## Screenshots
-![](screenshots/home.png)
-![Weak](screenshots/weak.png)
-![Strong](screenshots/strong.png)
-![History](screenshots/history.png)
+!<img width="1440" height="900" alt="screenshots:home" src="https://github.com/user-attachments/assets/246bf01c-d2a0-41ad-97fe-e8b6fb514e01" />
+(screenshots/home.png)
+!<img width="1440" height="900" alt="screenshots:weak" src="https://github.com/user-attachments/assets/fbb511ab-de74-4a5b-9f07-4587ae4bf008" />
+(screenshots/weak.png)
+!<img width="1440" height="900" alt="screenshots:strong" src="https://github.com/user-attachments/assets/34731923-9829-4868-bf79-309cbb8d3705" />
+(screenshots/strong.png)
+!<img width="1440" height="900" alt="Screenshots:history" src="https://github.com/user-attachments/assets/95c812ea-9029-43ce-83cb-986e5ebc8c23" />
+(screenshots/history.png)
 
 ## Installation (macOS/Linux)
     git clone https://github.com/YOUR-USERNAME/password-strength-checker.git
