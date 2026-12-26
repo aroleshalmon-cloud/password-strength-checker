@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Password Strength Checker</title><link rel="stylesheet" href="/static/css/style.css"></head><body>
+<nav><a href="/">Checker</a><a href="/history">History</a><a href="/settings">Settings</a><a href="/about">About</a></nav><main>
+<h1>Password Strength Checker</h1>
+<label for="pw">Password</label>
+<div class="row"><input id="pw" type="password" placeholder="Enter your password" autocomplete="off"><button id="toggle" type="button">Show</button></div>
+<div class="row"><button id="check" type="button">Analyze password</button><button id="gen" type="button">Generate random</button></div>
+<div class="bar"><div id="fill"></div></div><p id="rating" aria-live="polite"></p>
+<ul id="details"></ul><h2>Suggestions</h2><ul id="tips"></ul>
+<script>const COMMON = new Set({{ common|tojson }});</script><script src="/static/js/script.js"></script>
+</main></body></html>

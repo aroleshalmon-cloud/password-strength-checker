@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Password Strength Checker</title><link rel="stylesheet" href="/static/css/style.css"></head><body>
+<nav><a href="/">Checker</a><a href="/history">History</a><a href="/settings">Settings</a><a href="/about">About</a></nav><main>
+<h1>Anonymous analysis history</h1><p>Passwords are never stored.</p>
+<table><tr><th>Time</th><th>Rating</th><th>Score</th><th>Length</th></tr>
+{% for r in rows %}<tr><td>{{ r.created.strftime("%d-%m %H:%M") }}</td><td>{{ r.rating }}</td><td>{{ r.score }}</td><td>{{ r.length }}</td></tr>{% endfor %}</table>
+</main></body></html>
